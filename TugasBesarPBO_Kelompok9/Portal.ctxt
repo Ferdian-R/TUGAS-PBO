@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Portal
+comment1.params=
+comment1.target=Portal()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ prepareAnimation()
+comment4.params=
+comment4.target=void\ animasiPortal()
+comment5.params=
+comment5.target=void\ checkCollisionWithPlayer()
+numComments=6

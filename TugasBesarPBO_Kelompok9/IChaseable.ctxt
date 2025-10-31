@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=IChaseable
+comment1.params=Player
+comment1.target=void\ chaseTarget(greenfoot.Actor)
+numComments=2

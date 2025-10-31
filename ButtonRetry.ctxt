@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=ButtonRetry
+comment1.params=sound
+comment1.target=ButtonRetry(greenfoot.GreenfootSound)
+comment2.params=
+comment2.target=void\ act()
+numComments=3

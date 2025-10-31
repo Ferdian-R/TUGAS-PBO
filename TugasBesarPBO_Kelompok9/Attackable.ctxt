@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=Attackable
+comment1.params=damage
+comment1.target=void\ takeDamage(int)
+numComments=2
